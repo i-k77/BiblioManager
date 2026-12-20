@@ -1,0 +1,37 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 160">
+  <defs>
+    <linearGradient id="book" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E8C8F5"/>
+      <stop offset="100%" stop-color="#A98AD8"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="420" height="160" rx="22" fill="#30213F"/>
+
+  <g transform="translate(22 25)">
+    <path d="M12 22 Q48 5 82 25 L82 105 Q48 85 12 102 Z"
+          fill="url(#book)" stroke="#F8EAFB" stroke-width="3"/>
+    <path d="M82 25 Q116 5 152 22 L152 102 Q116 85 82 105 Z"
+          fill="#D9B8ED" stroke="#F8EAFB" stroke-width="3"/>
+    <path d="M82 25 V105" stroke="#FFFFFF" stroke-width="3"/>
+    <path d="M25 43 Q48 35 68 45 M25 59 Q48 51 68 61
+             M96 45 Q116 35 139 43 M96 61 Q116 51 139 59"
+          fill="none" stroke="#795A9D" stroke-width="3" stroke-linecap="round"/>
+    <path d="M82 8 L87 0 L92 8 L100 13 L92 18 L87 26 L82 18 L74 13 Z"
+          fill="#F5D6A6"/>
+  </g>
+
+  <text x="205" y="78" font-family="Georgia,serif"
+        font-size="34" font-weight="bold" fill="#F3DDFB">
+    Biblio
+  </text>
+  <text x="205" y="113" font-family="Georgia,serif"
+        font-size="34" font-weight="bold" fill="#FFFFFF">
+    Manager
+  </text>
+  <text x="207" y="137" font-family="Arial,sans-serif"
+        font-size="11" letter-spacing="2" fill="#D9C3EB">
+    LIRE • GÉRER • PARTAGER
+  </text>
+</svg>
